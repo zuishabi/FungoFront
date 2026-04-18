@@ -1,0 +1,41 @@
+.all-animates-pagination{
+    padding:20px;
+    margin:auto;
+    background-color:#7d30e1;
+    width:fit-content;
+    border-radius:10px
+}
+
+.all-animates-pagination .ant-pagination-item-active:hover{
+    border-color: #ffffff;
+}
+
+.all-animates-pagination .ant-pagination-item{
+    border-color: white;
+    background-color: transparent;
+    overflow: hidden;
+}
+
+.all-animates-pagination .ant-pagination-item a{
+    background-color: #d6c9b823;
+}
+
+.all-animates-pagination .ant-pagination-item a:hover{
+    color: black;
+}
+
+.all-animates-pagination .ant-pagination-item-active a{
+    background-color: white;
+    color: #f700fffd;
+}
+
+.animatesContainer{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    background-color: #d6c9b823;
+    padding: 20px;
+    border-radius: 30px;
+    margin-bottom: 50px;
+    box-shadow: 0 8px 5px rgba(0, 0, 0, 0.548)
+}

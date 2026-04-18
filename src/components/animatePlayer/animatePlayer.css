@@ -1,0 +1,39 @@
+.playerPage {
+    padding: 50px 50px;
+}
+
+.playerShell {
+    flex: 1 1 auto;
+    min-width: 800px;
+    aspect-ratio: 16 / 9;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.sidePanel{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.episodePanel {
+    width: 400px;
+    padding-top: 20px;
+    background-color: rgba(1, 1, 1, 0.185);
+    border-radius: 10px;
+    padding: 10px
+}
+
+.clicked-btn{
+    background-color: aqua;
+}
+
+.likePanel{
+    background-color: rgba(1, 1, 1, 0.185);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap:50px
+}

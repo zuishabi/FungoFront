@@ -1,0 +1,95 @@
+.infoP{
+    margin:2px 0;
+    color: #f3f8ffa2;
+}
+
+.tab{
+    margin-bottom: 2px;
+    padding: 10px 20px;
+    background-color: #e16ee5ba;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 2px solid black;
+}
+
+.tab:hover{
+    background-color: rgba(209, 74, 209, 0.505);
+    border-color: rgb(248, 0, 211);
+    box-shadow: 0 8px 30px #ff00ff, inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    text-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+}
+
+.tab.chosen{
+    background-color: rgba(209, 74, 209, 0.505);
+    border-color: rgb(248, 0, 211);
+    box-shadow: 0 8px 30px #ff00ff, inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    text-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+}
+
+.userCenterPanel{
+    position: relative;
+    box-shadow: 0px 8px 3px rgba(0, 0, 0, 0.42);
+    display: flex;
+    gap: 20;
+    background-color: #c2c2c256;
+    padding: 20px 50px;
+    margin: 0px 80px;
+    border-radius: 20px;
+}
+
+.socialMedia-button{
+    cursor: pointer;
+    width: 72px;
+    height: 72px;
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset -10px -10px 5px rgba(255, 255, 255, 0.1),
+        10px 15px 10px rgba(0,0,0,0.1),
+        inset 10px 10px 5px rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    transition: all 0.2s ease;
+    z-index: 10;
+}
+
+.socialMedia-button::before{
+    content: '';
+    position: absolute;
+    inset: 5px;
+    box-shadow: inset 3px 3px 0 #ffffffc2;
+    z-index:1;
+    border-radius: 20px;
+    filter: blur(2px);
+    pointer-events: none;
+}
+
+.socialMedia-button::after{
+    content: '';
+    z-index:-1;
+    position: absolute;
+    inset: 4px;
+    border-radius: 20px;
+    background-color: #ff00ff57;
+}
+
+.socialMedia-button:hover{
+    transform: translateY(-4px);
+}
+
+.animation-container{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+.socialMedia-panel{
+    position: absolute;
+    width: 200px;
+    height: 70px;
+    right: 25px;
+    bottom:0;
+    transform: translateY(100%);
+    border-top: 0;
+}

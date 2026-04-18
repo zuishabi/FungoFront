@@ -1,0 +1,326 @@
+.Carousel{
+    margin: auto;
+    width: 55%;
+    background-color: #f3f8ff27;
+    margin-top: 10px;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.carouselItem {
+    position: relative;
+    display: block;
+    aspect-ratio: 3 / 1;
+}
+
+.carouselItem .bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 1;
+}
+
+.carouselItem .cardOverlay {
+    position: absolute;
+    left: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    width: 15%;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.carouselItem .cardOverlay:hover {
+    transform: translateY(-50%) translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.cardOverlay img{
+    aspect-ratio: 2 / 3;
+    width: 100%;
+}
+
+.cardOverlay p{
+    margin: 5px;
+    text-align: center;
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+
+.todayUpdateContainer{
+    padding: 10px 50px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.todayUpdateContainer h1{
+    font-size: 25px;
+    margin: 8px;
+}
+
+.todayUpdateContainer .subContainer{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 20px;
+}
+
+
+.todayUpdateContainer .noData .ant-empty-description{
+    font-size: 20px;
+    color: aliceblue;
+}
+
+
+.animateItemCardImgWrapper {
+    position: relative;
+    display: block;
+    border-radius: 10px;
+    overflow: hidden;
+    outline: none;
+    text-decoration: none;
+    margin: 0;
+}
+
+.animateItemCardImgWrapper::before {
+    content: '▶';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0);
+    opacity: 0;
+    transform: scale(0.5);
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+.animateItemCardImgWrapper:hover::before {
+    opacity: 1;
+    background-color: rgba(0, 0, 0, 0.5);
+    transform: scale(1);
+}
+
+.animateItemCardImg{
+    vertical-align: middle;
+    border-radius: 10px;
+    width: 100%;
+    aspect-ratio: 3/2;
+    object-fit: cover;
+}
+
+.animateItemCardName{
+    margin: 5px;
+    font-size: 15px;
+}
+
+.animateItemCardImgWrapper .state{
+    position: absolute;
+    bottom: 5%;
+    right: 5%;
+    margin: 0;  
+    padding: 3px 5px; 
+    background-color: rgba(0, 0, 0, 0.6); 
+    color: white; 
+    border-radius: 5px; 
+}
+
+.animateItemCardImgWrapper .year{
+    position: absolute;
+    bottom: 5%;
+    left: 5%;
+    margin: 0;  
+    padding: 3px 5px; 
+    background-color: rgba(0, 0, 0, 0.6); 
+    color: white; 
+    border-radius: 5px; 
+}
+
+
+
+
+.noticeContainer{
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+
+.noticePanel{
+    border: none;
+    border-radius: 0px;
+}
+
+.noticePanel .ant-collapse-item{
+    background-color: #d6c9b86e;
+    border: none;
+    margin-bottom: 5px;
+}
+
+.noticePanel .ant-collapse-panel{
+    background-color: #D6C9B8;
+    border: none;
+}
+
+.panel{
+    background-color: #e16ee5ba; 
+    border: 4px solid rgb(0, 0, 0); 
+    box-shadow: 0 8px 5px rgba(0, 0, 0, 0.548), inset 0 1px 0 rgba(221, 1, 255, 0.452);
+    transition: all 0.3s ease;
+    color: black;
+}
+
+.panel:hover {
+    background-color: rgba(209, 74, 209, 0.505);
+    border-color: rgb(248, 0, 211);
+    box-shadow: 0 8px 30px #ff00ff, inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.panel-2{
+    background-color: #7d30e1bf;
+    border: 4px solid rgb(55, 2, 105);
+    box-shadow: 0px 8px 3px rgba(0, 0, 0, 0.42);
+    color: black; 
+}
+
+.searchPanel{
+    background-color: #f3f8ff8c;
+    position: relative;
+}
+
+.searchPanel .ant-input-affix-wrapper{
+    border-radius: 0;
+    background-color: #00000000;
+    border: 0;
+}
+
+.picturePanel-top{
+    content: "";
+    position: absolute;
+    width: 80%;
+    height: 200px;
+    background-color: transparent;
+    bottom:44px;
+    left: 10%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.picturePanel-top img{
+    position: absolute;
+    bottom: 0px; 
+    left: 0;
+    width: 100%;
+    transition: transform 0.4s ease;
+    transform: translateY(200px);
+}
+
+.picturePanel-top.fixed .isFocus{
+    transform: translateY(200px);
+}
+
+.picturePanel-top .isFocus{
+    transform: translateY(0);
+}
+
+.picturePanel-bottom{
+    content: "";
+    position: absolute;
+    width: 80%;
+    height: 250px;
+    background-color: transparent;
+    top:44px;
+    left: 10%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.picturePanel-bottom img{
+    position: absolute;
+    bottom: 0px; 
+    left: 0;
+    width: 100%;
+    transition: transform 0.4s ease;
+    transform: translateY(-300px) rotate(180deg);
+}
+
+.picturePanel-bottom.fixed .isFocus{
+    transform: translateY(0) rotate(180deg);
+}
+
+.picturePanel-bottom .isFocus{
+    transform: translateY(-300px) rotate(180deg);
+}
+
+.neon-text {
+    /* 基础文字样式 */
+    font-family: 'Arial Black', sans-serif; /* 粗体字体更显霓虹感 */
+    font-size: 4rem;
+    text-align: center;
+    /* 初始颜色和阴影 */
+    color: #0000008a; /* 文字基础色为白色，阴影决定实际颜色 */
+    position: relative;
+    text-shadow: 
+        0 0 10px #0ff,    /* 小半径蓝色光 */
+        0 0 20px #ff00ff,   /* 中半径蓝色光 */
+        0 0 30px #0ff;   /* 大半径蓝色光 */
+    /* 关键帧动画：控制闪烁 */
+    animation: neon-blink 3s ease-in-out infinite;
+}
+
+/* 定义闪烁动画 */
+@keyframes neon-blink {
+  0%, 100% { 
+    text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff; 
+  }
+  50% { 
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff; /* 阴影消失，模拟灯灭效果 */
+  }
+}
+
+.functionPanel{
+    display: flex;
+    border: 4px solid black;
+    border-radius: 10px;
+    background-color: #f3f8ffa2;
+    margin: 0 50px;
+}
+
+.utils{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.fixedTop{
+    position: fixed;
+    top: 0;
+    width: calc(100% - 100px);  /* 减去左右边距的总和 */
+    z-index: 1000;
+}
+
+.mySubscribeBtn{
+    display: flex;
+    cursor: pointer;
+    color: black;
+}
+
+.allButton{
+    font-size: 20px;
+    cursor: pointer;
+}

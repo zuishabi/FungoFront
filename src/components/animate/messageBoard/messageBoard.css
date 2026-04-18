@@ -1,0 +1,125 @@
+.message-board{
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    position: relative;
+    margin: 40px 6px;
+    flex: 1;
+}
+
+@property --angle{
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.message-board::after ,.message-board::before{
+    content: "";
+    position: absolute;
+    top:50%;
+    left:50%;
+    translate: -50% -50%;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    padding: 3px;
+    border-radius: 10px;
+    background-image: conic-gradient(from var(--angle)
+        ,#687EFF,#80B3FF,#98E4FF,#B6FFFA,#687EFF);
+    animation: 3s spin linear infinite;
+}
+
+@keyframes spin{
+    from{
+        --angle:0deg;
+    }
+    to{
+        --angle:360deg;
+    }
+}
+
+.message-board::before{
+    filter: blur(1.2rem);
+}
+
+.message-board h2{
+    margin: 0;
+    font-size: 20px;
+    text-align: center;
+    user-select: none;
+    color: rgba(255, 192, 203, 0.683);
+    padding: 10px 0;
+    border-radius: 10px 10px 0 0;
+    background-image: linear-gradient(to bottom,#e16ee58d, #9795f0);
+}
+
+.send-message{
+    border-radius: 0 0 10px 10px;
+    height: 40px;
+    overflow: hidden;
+    display: flex;
+}
+
+.message-input{
+    height: 100%;
+    font-size: 16px;
+    border-radius: 0;
+}
+
+.send-button{
+    font-size: 20px;
+    padding: 0 10px;
+    cursor: pointer;
+    background-color: #E26EE5;
+}
+
+
+.content{
+    margin: 2px 0;
+    padding: 10px 0;
+    background-image: linear-gradient(to bottom, #9795f0 0%, #fac2cf 100%);
+    overflow: hidden;
+    position: relative;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+}
+
+.message-item{
+    margin:5px 10px;
+    padding: 10px 5px;
+    border:1px solid rgb(255, 213, 0);
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #e16ee575;
+    opacity: 1;
+    transform: scale(1) translateY(0px);
+    transition: opacity 280ms ease, transform 280ms ease;
+}
+
+.message-item.is-enter{
+    animation: message-enter 280ms ease;
+}
+
+.message-item.is-leave{
+    opacity: 0;
+    transform: scale(0.84);
+}
+
+.message-item:hover{
+    transform: scale(1.05);
+}
+
+@keyframes message-enter {
+    from {
+        opacity: 0;
+        transform: scale(0.84);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

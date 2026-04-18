@@ -1,0 +1,188 @@
+.headerContainer {
+	display: flex;
+	position: relative;
+	width: 100%;
+	height: 80px;
+	overflow: hidden;
+	transition: height 0.35s ease;
+	justify-content: space-between;
+}
+
+.headerContainer:hover {
+	height: 200px;
+}
+
+.logo {
+	display: inline-flex;
+	align-items: center;
+	margin: 0 16px 0 0;
+    padding: 0px 10px;
+	font-size: 40px;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	color: #ffffff;
+	border-radius: 10px;
+	user-select: none;
+	z-index: 2;
+}
+
+.header{
+	z-index: 2;
+	display: flex;
+	align-items: center;
+	background: transparent;
+}
+
+.menu{
+	z-index: 2;
+	color: #ffffff;
+	flex: 1;
+	min-width: 0;
+	font-size: 15px;
+}
+
+.menu.ant-menu-horizontal {
+	background: transparent;
+}
+
+.menu.ant-menu-horizontal .ant-menu-item,
+.menu.ant-menu-horizontal .ant-menu-submenu-title {
+	color: #ffffff;
+	transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.menu.ant-menu-horizontal .ant-menu-item:hover,
+.menu.ant-menu-horizontal .ant-menu-submenu-title:hover {
+	color: #ff6fae;
+	animation: menu-bounce 0.35s ease;
+}
+
+.menu.ant-menu-horizontal .ant-menu-item:hover .ant-menu-title-content,
+.menu.ant-menu-horizontal .ant-menu-item-active .ant-menu-title-content,
+.menu.ant-menu-horizontal .ant-menu-submenu-title:hover .ant-menu-title-content {
+	color: #ff6fae !important;
+}
+
+.menu.ant-menu-horizontal .ant-menu-item::after,
+.menu.ant-menu-horizontal .ant-menu-submenu::after,
+.menu.ant-menu-horizontal .ant-menu-item-selected::after {
+	border-bottom: none !important;
+}
+
+@keyframes menu-bounce {
+	0% { transform: translateY(0); }
+	40% { transform: translateY(-4px); }
+	100% { transform: translateY(0); }
+}
+
+.headerBg{
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	z-index: 0;
+	pointer-events: none;
+}
+
+.userInfo{
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+	padding: 10px 40px;
+	z-index: 2;
+}
+
+.loginBtn{
+	background-color: #ff6fad59;
+}
+
+.userInfo .ant-btn:focus-visible,
+.userInfo .ant-btn:focus {
+	outline: none;
+	box-shadow: none;
+}
+
+.userInfo .modal{
+	background-color: #ff6fae;
+}
+
+.popPanel{
+	width: 200px;
+	height: 300px;
+	background-color: #ff6fae;
+	border: 0;
+}
+
+.avatar{
+	cursor: pointer;
+}
+
+.userName{
+	text-align: center;
+	font-size: 18px;
+	margin: 16px 0px;
+}
+
+.pictureCut{
+	margin: auto;
+	width: 100%;
+	aspect-ratio: 1/1;
+	overflow: hidden;
+	position: relative;
+}
+
+.pictureCut .pic-1,
+.pictureCut .pic-2,
+.pictureCut .pic-3 {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.3s ease-out;
+}
+
+.pictureCut .pic-1 {
+	transform: translateY(0);
+	z-index: 2;
+	transition-delay: 0.2s;
+}
+
+.pictureCut .pic-2 {
+	transform: translateY(100%);
+	z-index: 1;
+	transition-delay: 0s;
+}
+
+.pictureCut .pic-3{
+	transform: translateY(100%);
+	z-index: 1;
+	transition-delay: 0s;
+}
+
+.pictureCut.password-focused .pic-1 {
+	transform: translateY(100%);
+	transition-delay: 0s;
+}
+
+.pictureCut.password-focused .pic-2 {
+	transform: translateY(0);
+	transition-delay: 0.2s;
+}
+
+.pictureCut.password-focused .pic-3 {
+	transform: translateY(100%);
+	transition-delay: 0s;
+}
+
+.pictureCut.login-fail .pic-3 {
+	transform: translateY(0);
+	transition-delay: 0.2s;
+}
+
+.pictureCut.login-fail .pic-2,
+.pictureCut.login-fail .pic-1 {
+	transform: translateY(100%);
+	transition-delay: 0s;
+}
