@@ -117,7 +117,7 @@ function VideoPlayer({ src, detail, prev, next, playPrev, playNext }: AnimatePro
     }
 
     return (
-        <div style={{ width: "100%", height: "100%" }} className='player-wrapper' id='player-wrapper'
+        <div style={{ width: "100%", height: "100%" }} className={`player-wrapper ${controlsVisible ? "" : "cursor-hidden"}`} id='player-wrapper'
         >
             <ReactPlayer src={src} poster={`/static/animate/${detail.id}/big-cover.png`} controls={false}
                 style={{ width: "100%", height: "auto", aspectRatio: "16/9" }} ref={playerRef} playing={playing}

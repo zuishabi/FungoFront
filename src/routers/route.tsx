@@ -8,6 +8,7 @@ import Community from "../components/community/community";
 import Game from "../components/game/game";
 import Live from "../components/live/live";
 import AllAnimatesPage from "../components/allAnimatesPage/allAnimatesPage";
+import SearchAnimatesPage from "../components/searchAnimatesPage/searchAnimatesPage";
 
 
 const router = createBrowserRouter([
@@ -46,6 +47,10 @@ const router = createBrowserRouter([
             {
                 path:"allAnimates",
                 Component: AllAnimatesPage,
+            },
+            {
+                path:"searchAnimtes",
+                Component: SearchAnimatesPage,
             }
         ],
     }

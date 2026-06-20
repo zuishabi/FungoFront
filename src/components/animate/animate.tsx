@@ -7,6 +7,7 @@ import MessageBoard from "./messageBoard/messageBoard"
 import Notice from "./notice/notice"
 import RecommendList from "./recommendList/recommendList"
 import TodayUpdate from "./todayUpdate/todayUpdate"
+import AiHelper from "../aiHelper/aiHelper"
 
 function Animate() {
     return (
@@ -34,6 +35,7 @@ function Animate() {
                     <MessageBoard />
                 </div>
             </div>
+            <AiHelper />
         </>
     )
 }

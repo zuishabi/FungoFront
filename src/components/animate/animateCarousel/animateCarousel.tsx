@@ -10,7 +10,7 @@ const items = [
     },
     {
         title: "彻夜之歌第一季",
-        id:2,
+        id:3,
         to: "/animatePlayer?id=3"
     }
 ]
@@ -32,11 +32,8 @@ function AnimateCarousel() {
                     key={`${item.title}-${index}`}
                     to={item.to}
                     className="carouselItem"
-                >
-                    <img src={`/static/animate/carousel/${item.id}/bg.png`} className="bg" />
-                    <div
-                        className="cardOverlay"
-                        onMouseEnter={() => {
+                    target="_blank"
+                    onMouseEnter={() => {
                             setHoverBackground(`/static/animate/carousel/${item.id}/hover-bg.png`)
                         }}
                         onMouseLeave={() => {
@@ -45,6 +42,11 @@ function AnimateCarousel() {
                         onClick={()=>{
                             setHoverBackground(null)
                         }}
+                >
+                    <img src={`/static/animate/carousel/${item.id}/bg.png`} className="bg" />
+                    <p className="mobileTitle">{item.title}</p>
+                    <div
+                        className="cardOverlay"
                     >
                         <img src={`/static/animate/${item.id}/card-cover.png`} />
                         <p>{item.title}</p>
